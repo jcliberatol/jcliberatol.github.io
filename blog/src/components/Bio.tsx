@@ -32,9 +32,7 @@ function Bio(props: BioProps) {
         <a href="https://www.linkedin.com/in/juan-camilo-liberato-luna-100a2b33/">Linkedin</a>.
      
         <br />
-        jcliberatol@unal.edu.co   
-        <br />
-        +57 3193686868
+        juan.liberato.luna@gmail.com
       </p>
     </div>
   )

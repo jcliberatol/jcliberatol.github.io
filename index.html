@@ -1,61 +1,645 @@
-
-<!DOCTYPE HTML>
-<html style="overflow:hidden">
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-  
-  <title>Juan Liberato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Juan Liberato Luna — Healthcare Data Architecture, RWE &amp; Data Platforms</title>
+  <meta name="description" content="Juan Liberato Luna — Senior Clinical Data Modeler at Tempus AI. Engineering leader in Healthcare Data Architecture, Real-World Evidence (OMOP, FHIR), Lakehouse Data Platforms, and Statistical Computing.">
+  <meta property="og:title" content="Juan Liberato Luna — Healthcare Data Architecture &amp; Data Platforms">
+  <meta property="og:description" content="Senior Clinical Data Modeler @ Tempus AI · Multimodal Oncology RWE, FHIR/OMOP Harmonization, Global Lakehouse Platforms &amp; Statistical Software.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jcliberatol.github.io/">
+  <meta property="og:image" content="https://jcliberatol.github.io/files/juan-liberato-portrait.png">
 
-  <link rel="stylesheet" href="css/main.css">
-  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.1/css/font-awesome.min.css">
-  <link href='https://fonts.googleapis.com/css?family=Titillium+Web' rel='stylesheet' type='text/css'>
-  <script type="text/javascript" src="https://cdnjs.cloudflare.com/ajax/libs/jquery/2.2.3/jquery.min.js"></script>
-  <script type="text/javascript" src="js/color.js"></script>
-
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;family=Titillium+Web:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
 </head>
-
 <body>
-  <div class="page">
-    
 
+  <!-- CSS 3D Parabolic Shard Stream (Modernized tribute to original 3D ribbon) -->
+  <div class="ambient-canvas" aria-hidden="true">
+    <div id="shardStage" class="shard-stage"></div>
+  </div>
 
-      <div class="bighead">
-    <div class="rotating">
+  <!-- Sticky Navigation -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">JL</span>
+        <span class="brand-text-full">Juan Liberato Luna</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary sections">
+        <a href="#about">Profile</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" id="toggleMotionBtn" class="btn" aria-pressed="true" title="Toggle 3D background animation">
+          <span class="motion-dot" aria-hidden="true"></span>
+          <span id="motionLabel">Motion: On</span>
+        </button>
+        <button type="button" id="printCvBtn" class="btn btn-primary" title="Print or save clean PDF CV">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 9V2h12v7"></path>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>Print / PDF CV</span>
+        </button>
       </div>
-      <h1 class="title"> Juan Liberato </h1>
-
-     
-      <h3 class="subtitle">Healthcare
-       & Data Visualization / Analytics </h3>
-        <h3 class="subtitle">Technical Product Manager - Real World Data @ <a href="https://www.promptlyhealth.com/">Promptly Health</a></h3>
-      <div><img style="width:200px;" src="/files/NU-Tutores-JuanLiberato.png"></div>
-  </div>
-
-
-  <div class="rest">
-    <div class="menu">
-      <a href="cv_en.html">CV</a>
     </div>
-     <div class="social">
-       <a href="https://github.com/jcliberatol"><i class="fa fa-github" ></i></a>
-       <a href="https://www.linkedin.com/in/juan-camilo-liberato-luna-100a2b33?trk=hp-identity-name"><i class="fa fa-linkedin" ></i></a>
-     </div>
-     <div class="mail">
-       mail : jcliberatol <b>@</b> unal <b>.</b> edu <b>.</b> co
-     </div>
-  </div>
+  </header>
 
+  <main id="top" class="shell">
 
-  </div>
+    <!-- Hero / Identity Card -->
+    <section class="hero-card" aria-label="Introduction">
+      <div class="hero-perspective" aria-hidden="true">
+        <div id="heroShardStage" class="hero-shard-stage"></div>
+      </div>
+      <div class="hero-top">
+        <div class="portrait-frame">
+          <img src="files/juan-liberato-portrait.png" alt="Portrait of Juan Liberato Luna" width="188" height="188">
+        </div>
 
+        <div class="hero-identity">
+          <div class="role-pill">
+            <span class="role-pill-dot" aria-hidden="true"></span>
+            <span>Senior Clinical Data Modeler @ Tempus AI</span>
+          </div>
 
+          <h1 class="hero-title">Juan Liberato Luna</h1>
+          <p class="hero-subtitle">
+            <strong>Healthcare Data Architecture, Real-World Evidence &amp; Data Platforms</strong>
+            &mdash; Multimodal Oncology, Enterprise Lakehouses &amp; Statistical Computing
+          </p>
 
+          <div class="contact-row">
+            <span class="contact-chip static">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span>Porto, Portugal (UTC)</span>
+            </span>
 
+            <button type="button" id="copyEmailBtn" class="contact-chip" title="Click to copy email address">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>juan.liberato.luna@gmail.com</span>
+              <span id="copyEmailBadge" class="copy-badge">Copy</span>
+            </button>
 
+            <a class="contact-chip" href="https://github.com/jcliberatol" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.38-3.87-1.38-.52-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"></path>
+              </svg>
+              <span>github.com/jcliberatol</span>
+            </a>
+
+            <a class="contact-chip" href="https://www.linkedin.com/in/juan-camilo-liberato-luna-100a2b33/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics-strip">
+        <div class="metric-item">
+          <div class="metric-value">12+ Years</div>
+          <div class="metric-label">Healthcare RWE, data platforms, ML &amp; statistical software</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">Oncology &amp; RWE</div>
+          <div class="metric-label">Multimodal clinical, genomic &amp; HL7 FHIR / OMOP CDM pipelines</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">40+ Countries</div>
+          <div class="metric-label">Global lakehouse leadership across 60+ enterprise data sources</div>
+        </div>
+        <div class="metric-item">
+          <div class="metric-value">2M+ Patients</div>
+          <div class="metric-label">Federated outcomes research across hospital, NHS &amp; pharma networks</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Profile -->
+    <section id="about" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Profile</h2>
+        <span class="section-subtitle">US &amp; EU Healthcare · Enterprise Data · Applied Statistics</span>
+      </div>
+      <p class="profile-lead">
+        Engineering and data architecture leader with a diversified career spanning <strong>clinical data modeling</strong>,
+        <strong>enterprise lakehouse platforms</strong>, <strong>statistical computing</strong>, and <strong>full-stack analytics products</strong>.
+        Experienced across high-growth health-tech companies, global enterprises, and academic research groups — aligning technical
+        architecture and data governance with clinical and business impact.
+      </p>
+      <p class="profile-lead">
+        Deep specialization in <strong>US and European regulated healthcare markets</strong>: architecting AI-ready multimodal oncology
+        datasets, HL7 FHIR-to-OMOP CDM harmonization pipelines, federated hospital/pharma outcomes research (PROMs), and computerized
+        adaptive psychometric assessments.
+      </p>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Professional Experience</h2>
+        <div class="view-toggle-group" role="group" aria-label="Experience detail level">
+          <button type="button" id="viewDetailedBtn" class="view-toggle-btn active">Detailed</button>
+          <button type="button" id="viewCompactBtn" class="view-toggle-btn">Compact</button>
+        </div>
+      </div>
+
+      <div class="timeline">
+
+        <!-- 1. Tempus AI -->
+        <article class="role-card current">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company"><a href="https://www.tempus.com/" target="_blank" rel="noopener noreferrer">Tempus AI</a></h3>
+                <span class="role-position">Senior Clinical Data Modeler</span>
+              </div>
+              <p class="role-summary">Multimodal oncology clinical data modeling, FHIR-to-OMOP harmonization, and AI-assisted RWE workflows.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">2026 &ndash; Present</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Architect and maintain AI-ready multimodal oncology data models, integrating longitudinal clinical, molecular/genomic, and biomarker datasets for real-world evidence (RWE) and precision medicine analytics.</li>
+                <li>Design HL7 FHIR-to-OMOP Common Data Model (CDM) harmonization pipelines.</li>
+                <li>Build LLM-assisted clinical abstraction and data-enrichment workflows, defining validation frameworks, schema governance, and quality benchmarks to audit AI-extracted clinical facts against structured medical standards.</li>
+                <li>Partner cross-functionally with clinical informaticists, oncologists, and ML/data teams to translate complex oncology phenotypes and patient journeys into reproducible, analytics-grade datasets.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Technologies and standards">
+                <li class="tag">OMOP CDM</li>
+                <li class="tag">HL7 FHIR</li>
+                <li class="tag">Multimodal Oncology RWE</li>
+                <li class="tag">Genomics &amp; Biomarkers</li>
+                <li class="tag">LLM Clinical Abstraction</li>
+                <li class="tag">Schema Governance</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. ISS -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company"><a href="https://www.issworld.com/en" target="_blank" rel="noopener noreferrer">ISS A/S</a></h3>
+                <span class="role-position">Team Lead, Data Platforms &mdash; Global Big Data</span>
+              </div>
+              <p class="role-summary">Global enterprise lakehouse platform spanning 60+ data sources across 40+ countries.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Oct 2023 &ndash; Feb 2026</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Managed the global data platform engineering team supporting enterprise-scale analytics across <strong>60+ data sources</strong> in a modern lakehouse architecture operating in <strong>40+ countries</strong>.</li>
+                <li>Served as technical leader shaping platform strategy and partnering directly with senior leaders across Finance, HR, Operations, and Advanced Analytics.</li>
+                <li>Collaborated in steering global IT initiatives across Enterprise Architecture, DevSecOps, and the Project Management Office while consolidating global data platforms.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">Python</li>
+                <li class="tag">Spark / SparkSQL</li>
+                <li class="tag">Databricks</li>
+                <li class="tag">Azure Functions &amp; EventGrid</li>
+                <li class="tag">Azure DevOps CI/CD</li>
+                <li class="tag">Terraform</li>
+                <li class="tag">MSSQL</li>
+                <li class="tag">SAP &amp; Dynamics</li>
+                <li class="tag">Power BI</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Promptly Health -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company"><a href="https://www.promptlyhealth.com/" target="_blank" rel="noopener noreferrer">Promptly Health</a></h3>
+                <span class="role-position">Engineering Manager, Real-World Data &amp; Data Engineering</span>
+              </div>
+              <p class="role-summary">Built and led a 17-person Research, Analytics &amp; Data Engineering org for federated outcomes research across 2M+ patients.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Dec 2021 &ndash; Aug 2023</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Created, scaled, and led the Research, Data Analytics, and Data Engineering teams (<strong>17 people</strong>) delivering anonymized, federated data harmonization and outcomes-research architectures (hybrid lakehouse + federated) across European hospital and pharma partners.</li>
+                <li>Key technical contributor in landing major enterprise agreements across hospital networks, insurers, and the <strong>NHS</strong>.</li>
+                <li>Scaled longitudinal Real-World Data and PROMs collection across mobile apps and automated telephony serving hospitals, payers, and life-sciences partners across dozens of clinical conditions and <strong>2M+ patients</strong>.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">OMOP CDM</li>
+                <li class="tag">HL7 / FHIR</li>
+                <li class="tag">dbt</li>
+                <li class="tag">Python</li>
+                <li class="tag">PostgreSQL</li>
+                <li class="tag">AWS (S3, Glue, Redshift, Athena)</li>
+                <li class="tag">Airflow</li>
+                <li class="tag">TypeScript / React Native</li>
+                <li class="tag">Docker &amp; GitLab CI/CD</li>
+                <li class="tag">DAMA Data Governance</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. Unitus Therapy Intelligence -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company">Unitus Therapy Intelligence (Mundo Pato)</h3>
+                <span class="role-position">Director of Data Analytics</span>
+              </div>
+              <p class="role-summary">Clinical analytics, ML therapy recommendation engines, and computerized adaptive assessments for behavioral healthcare.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Oct 2016 &ndash; Nov 2021</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Led web analytics and therapy-intelligence products across international SaaS platforms, delivering real-time clinical dashboards, reporting pipelines, and ML-powered therapy recommendation engines.</li>
+                <li>Applied psychometric and computerized adaptive testing (CAT) models — including developmental assessments built in partnership with Harvard Medical School researchers — achieving up to a <strong>40% average reduction</strong> in assessment and skill-acquisition time.</li>
+                <li>Helped expand the product portfolio from autism therapy into broader behavioral wellness and US school-district Individualized Education Programs (IEPs).</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">TypeScript / React</li>
+                <li class="tag">D3.js</li>
+                <li class="tag">R &amp; Psychometrics</li>
+                <li class="tag">Python</li>
+                <li class="tag">Java EE</li>
+                <li class="tag">MySQL</li>
+                <li class="tag">AWS (DynamoDB, Kinesis, Lambda, CDK IaC)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. OpenEnglish / NextU -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company">OpenEnglish / Next University (NextU)</h3>
+                <span class="role-position">Data Scientist &amp; Big Data Content Manager</span>
+              </div>
+              <p class="role-summary">Adaptive language placement testing (R &amp; Java) and Big Data engineering curriculum leadership.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Jan 2016 &ndash; Sep 2016</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Developed the <strong>Open English Junior</strong> computerized adaptive assessment engine in <code>R</code> and <code>Java</code> to calibrate English proficiency placement for incoming students.</li>
+                <li>Led a team of 5 engineers authoring NextU's Big Data specialization curriculum across Data Visualization (<code>D3.js</code>, <code>ggplot2</code>), Web Crawling &amp; Machine Learning (<code>Python</code>), and Applied Statistics (<code>R</code>).</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">R</li>
+                <li class="tag">Python</li>
+                <li class="tag">Java</li>
+                <li class="tag">D3.js &amp; ggplot2</li>
+                <li class="tag">Adaptive Testing (IRT)</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Linden Learning / Victory Productions -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company">Victory Productions / Linden Learning</h3>
+                <span class="role-position">Front-End &amp; 3D Simulation Developer</span>
+              </div>
+              <p class="role-summary">Interactive 2D/3D WebGL physics simulations for Pearson Education and multilingual learning SPAs.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Dec 2015 &ndash; Jul 2016</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Engineered interactive 2D and 3D WebGL physics-of-materials simulations using <code>Three.js</code> for <strong>Pearson Education</strong> STEM courses.</li>
+                <li>Built localized HTML5 single-page learning and assessment applications across 5 languages integrated with telemetry pipelines.</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">Three.js / WebGL</li>
+                <li class="tag">JavaScript / HTML5</li>
+                <li class="tag">STEM Simulation</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. UNAL SICS Research Group -->
+        <article class="role-card">
+          <div class="role-head" tabindex="0" role="button" aria-expanded="true">
+            <div class="role-main">
+              <div class="role-title-row">
+                <h3 class="role-company"><a href="https://github.com/jcliberatol/IRTppcpp" target="_blank" rel="noopener noreferrer">Universidad Nacional de Colombia &mdash; SICS Research Group</a></h3>
+                <span class="role-position">Statistical Software Developer &amp; Team Lead</span>
+              </div>
+              <p class="role-summary">Led engineering of the IRTpp C++/R CRAN library for large-scale Multidimensional Item Response Theory.</p>
+            </div>
+            <div class="role-meta">
+              <span class="role-date">Aug 2013 &ndash; Nov 2015</span>
+              <span class="role-chevron" aria-hidden="true">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+              </span>
+            </div>
+          </div>
+          <div class="role-details">
+            <div class="role-details-inner">
+              <ul class="role-bullets">
+                <li>Managed a 6-developer engineering team collaborating with 10+ statisticians to architect, optimize, and publish <strong>IRTpp</strong> on CRAN in <code>C++</code> and <code>R</code>.</li>
+                <li>Implemented numerical optimization routines (EM, BFGS, quadrature, Monte Carlo) and automated Linux cluster test harnesses across 100s of GB of national/international exam datasets (PISA, ICFES, GRE).</li>
+              </ul>
+              <ul class="tag-list" aria-label="Stack">
+                <li class="tag">C++</li>
+                <li class="tag">R / Rcpp</li>
+                <li class="tag">Numerical Optimization</li>
+                <li class="tag">Item Response Theory</li>
+                <li class="tag">Linux Clusters</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section id="education" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Education</h2>
+        <span class="section-subtitle">Academic Formation</span>
+      </div>
+
+      <div class="edu-grid">
+        <article class="edu-card ongoing">
+          <div>
+            <h3 class="edu-school">University of Porto &mdash; Faculty of Economics (FEP)</h3>
+            <p class="edu-degree">Master in Data Analytics (M.Sc. in Modeling, Data Analysis &amp; Decision Support Systems)</p>
+            <p class="edu-note">Graduate coursework in multivariate statistical modeling, data analysis, numerical methods, and decision support systems.</p>
+          </div>
+          <div class="edu-footer">
+            <span class="role-date">2024 &ndash; In Progress</span>
+            <span class="tag">Porto, Portugal</span>
+          </div>
+        </article>
+
+        <article class="edu-card">
+          <div>
+            <h3 class="edu-school">Universidad Nacional de Colombia</h3>
+            <p class="edu-degree">B.Eng. in Systems and Computing Engineering</p>
+            <p class="edu-note">
+              <strong>Thesis:</strong> <em>Computer Adaptive Testing: An Implementation for Web Servers and Web Browsers with Item Response Theory</em>
+              (RESTful adaptive assessment engine built on <code>IRTpp</code>, <code>R</code>, and <code>OpenCPU</code>).
+            </p>
+          </div>
+          <div class="edu-footer">
+            <span class="role-date">Feb 2009 &ndash; Aug 2015</span>
+            <span class="tag">Bogot&aacute;, Colombia</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Technical Skills & Domains -->
+    <section id="skills" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Skills &amp; Technical Domains</h2>
+        <span class="section-subtitle">Architecture · Data · Clinical Informatics · Scientific Computing</span>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3 class="skill-heading">Healthcare Data, RWE &amp; Clinical Standards</h3>
+          <ul class="tag-list">
+            <li class="tag">OMOP CDM</li>
+            <li class="tag">HL7 FHIR</li>
+            <li class="tag">Multimodal Oncology &amp; Genomics RWE</li>
+            <li class="tag">Clinical Data Modeling</li>
+            <li class="tag">LLM Clinical Abstraction &amp; QA</li>
+            <li class="tag">PROMs &amp; Outcomes Research</li>
+            <li class="tag">Federated Healthcare Analytics</li>
+            <li class="tag">Psychometrics (IRT / MIRT / CAT)</li>
+            <li class="tag">DAMA Data Governance</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-heading">Data Platforms, Lakehouse &amp; Warehousing</h3>
+          <ul class="tag-list">
+            <li class="tag">dbt</li>
+            <li class="tag">SQL &amp; SparkSQL</li>
+            <li class="tag">Databricks</li>
+            <li class="tag">Apache Spark</li>
+            <li class="tag">Delta Lake &amp; Apache Iceberg</li>
+            <li class="tag">BigQuery / Redshift / Athena</li>
+            <li class="tag">Apache Airflow</li>
+            <li class="tag">PostgreSQL / MSSQL / MySQL</li>
+            <li class="tag">DynamoDB &amp; NoSQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-heading">Cloud, Distributed Systems &amp; DevSecOps</h3>
+          <ul class="tag-list">
+            <li class="tag">AWS (S3, Glue, Lambda, Kinesis, API Gateway, CDK)</li>
+            <li class="tag">Azure (Functions, EventGrid, EventHubs, DevOps)</li>
+            <li class="tag">Google Cloud Platform</li>
+            <li class="tag">Terraform &amp; IaC</li>
+            <li class="tag">Docker &amp; Containerized Hybrid On-Prem/Cloud</li>
+            <li class="tag">GitLab &amp; GitHub CI/CD</li>
+            <li class="tag">Regulated Healthcare Environments (EU / US)</li>
+          </ul>
+        </div>
+
+        <div class="skill-card">
+          <h3 class="skill-heading">Scientific Computing, Backend &amp; Interactive Viz</h3>
+          <ul class="tag-list">
+            <li class="tag">Python (NumPy, SciPy, SymPy, scikit-learn, FastAPI, Django)</li>
+            <li class="tag">R &amp; C++ (Rcpp, IRTpp, ggplot2, Shiny)</li>
+            <li class="tag">TypeScript / JavaScript (React, Node.js / Koa / Express)</li>
+            <li class="tag">D3.js &amp; Three.js / WebGL / GLSL</li>
+            <li class="tag">LaTeX / KaTeX / Beamer</li>
+            <li class="tag">Power BI &amp; Metabase</li>
+          </ul>
+        </div>
+
+        <div class="skill-card full-span">
+          <h3 class="skill-heading">Leadership &amp; Spoken Languages</h3>
+          <ul class="tag-list">
+            <li class="tag">Engineering &amp; Technical Product Leadership</li>
+            <li class="tag">Scaling Cross-Functional Data Teams (up to 17 engineers &amp; researchers)</li>
+            <li class="tag">Enterprise Architecture &amp; OKRs</li>
+            <li class="tag">Spanish &mdash; Native</li>
+            <li class="tag">English &mdash; C1 (IELTS Certified / Full Professional)</li>
+            <li class="tag">Portuguese &mdash; Professional Working</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Open Source & Research Portfolio -->
+    <section id="portfolio" class="section-block">
+      <div class="section-header">
+        <h2 class="section-title">Selected Open Source &amp; Research Portfolio</h2>
+        <span class="section-subtitle">Scientific Software · Visualization · Numerical Modeling</span>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <article class="project-card">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Math Resource Builder &amp; Graduate Course Toolkit</h3>
+              <span class="project-year">2026</span>
+            </div>
+            <p class="project-desc">
+              Agentic mathematics publishing pipeline for secondary and bilingual (EN/ES) graduate-level university courses — combining numerically verified Python computations, exact-scale SVG geometry, MathBox 3D scenes, KaTeX, and Beamer/PDF export.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Python</li>
+              <li class="tag">NumPy / SciPy / SymPy</li>
+              <li class="tag">SVG Geometry</li>
+              <li class="tag">KaTeX &amp; Beamer</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jcliberatol/math-resource-builder" target="_blank" rel="noopener noreferrer">GitHub Repository &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">IRTpp &mdash; Item Response Theory in R &amp; C++</h3>
+              <span class="project-year">CRAN / Open Source</span>
+            </div>
+            <p class="project-desc">
+              High-performance statistical computing library for calibrating unidimensional and multidimensional Item Response Theory (MIRT) psychometric models and computerized adaptive tests across large-scale assessment databases.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">C++</li>
+              <li class="tag">R / Rcpp</li>
+              <li class="tag">EM &amp; BFGS Optimization</li>
+              <li class="tag">Psychometrics</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/jcliberatol/IRTppcpp" target="_blank" rel="noopener noreferrer">C++ Core Repo &rarr;</a>
+            <a class="project-link" href="https://www.rdocumentation.org/packages/IRTpp/versions/0.2.6.1" target="_blank" rel="noopener noreferrer">R Documentation &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Visual Math &mdash; 3D Linear Algebra in WebGL</h3>
+              <span class="project-year">2015</span>
+            </div>
+            <p class="project-desc">
+              Interactive 3D mathematical visualization framework combining WebGL (<code>Three.js</code>) and <code>KaTeX</code> to teach matrix transformations, coordinate frames, and spatial geometry in the Computer Graphics curriculum at Universidad Nacional de Colombia.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Three.js</li>
+              <li class="tag">WebGL</li>
+              <li class="tag">KaTeX</li>
+              <li class="tag">JavaScript</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="https://github.com/samigc/visualmath" target="_blank" rel="noopener noreferrer">GitHub Repository &rarr;</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div>
+            <div class="project-top">
+              <h3 class="project-title">Magdalena River Meander Geomorphology &amp; FEM</h3>
+              <span class="project-year">2012 &ndash; 2015</span>
+            </div>
+            <p class="project-desc">
+              Multi-stage GIS, agent-based, and Finite Element hydrodynamic and sediment-transport simulation of the Magdalena River at La Dorada, Caldas, supporting flood-risk mitigation and protective barrier placement.
+            </p>
+            <ul class="tag-list">
+              <li class="tag">Finite Element Analysis</li>
+              <li class="tag">GRASS GIS</li>
+              <li class="tag">Python &amp; Fortran</li>
+              <li class="tag">Mathematica</li>
+            </ul>
+          </div>
+          <div class="project-links">
+            <a class="project-link" href="files/numerigeo.pdf" target="_blank" rel="noopener noreferrer">Numerical FEM Paper (PDF) &rarr;</a>
+            <a class="project-link" href="files/artic.pdf" target="_blank" rel="noopener noreferrer">GIS Study (PDF) &rarr;</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <p>&copy; Juan Liberato Luna &middot; Hosted on GitHub Pages (<a href="https://jcliberatol.github.io">jcliberatol.github.io</a>)</p>
+    </footer>
+
+  </main>
+
+  <script src="js/site.js"></script>
 </body>
-<script type="text/javascript" src="js/main.js">
-
-</script>
 </html>
