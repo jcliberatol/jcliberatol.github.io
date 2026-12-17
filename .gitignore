@@ -1,0 +1,13 @@
+# Private job-specific applications, cover letters, and tailored CVs
+cv/private/
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# OS files
+.DS_Store
